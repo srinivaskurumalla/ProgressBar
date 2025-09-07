@@ -1,0 +1,38 @@
+<h1>Pagination</h1>
+
+@if (result().length == 0) {
+<div>No Products found</div>
+} @else {
+<div class="card-container">
+  @for(item of result(); track $index){
+  <div class="card">
+    <img
+      [src]="item.thumbnail"
+      alt="{{ item.title }}"
+      width="200"
+      height="200"
+    />
+    {{ item.title }}
+  </div>
+  }
+</div>
+
+<div class="pagination">
+  <button (click)="previousPage()" [disabled]="currentPage() === 0">
+    Prev
+  </button>
+  <!-- <span class="page-number"
+    >Page {{ currentPage() + 1 }} of {{ noOfPages() }}</span
+  > -->
+
+  <!-- page-numbers -->
+  @for(page of pageNumbers(); track page){
+  <button (click)="goToPage(page)" [class.active]="currentPage() === page">
+    {{ page + 1 }}
+  </button>
+  }
+  <button (click)="nextPage()" [disabled]="currentPage() === noOfPages() - 1">
+    Next
+  </button>
+</div>
+}

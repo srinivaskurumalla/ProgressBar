@@ -1,0 +1,22 @@
+<!-- <div class="outer">
+  <div class="inner" [style.width.%]="width()">{{ width() }}</div>
+</div> -->
+<h1>Progress Bar</h1>
+<div *ngFor="let bar of widths">
+  <div class="outer">
+    <div
+      class="inner"
+      [ngStyle]="{
+        width: bar.current + '%',
+        color: bar.current <= 5 ? 'black' : 'white'
+      }"
+    >
+      {{ bar.current }}%
+    </div>
+  </div>
+</div>
+
+<!-- <div class="buttons">
+  <button (click)="increase()">+</button>
+  <button (click)="decrease()">-</button>
+</div> -->

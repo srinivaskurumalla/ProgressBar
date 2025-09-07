@@ -1,0 +1,17 @@
+.outer {
+    border: 1px solid black;
+    border-radius: 10px;
+    overflow: hidden ;
+    margin: 10px;
+}
+
+.inner {
+    background-color: green;
+    /* width: 50%; */
+    transition: 0.5s ease-in;
+    /* color: white; */
+}
+
+.buttons{
+    margin: 10px;
+}

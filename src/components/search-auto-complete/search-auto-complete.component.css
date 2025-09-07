@@ -1,0 +1,30 @@
+.search-box {
+    width: 500px;
+    padding: 5px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.result {
+    width: 500px;
+    margin: 0 auto;
+    border: 1px solid black;
+    border-radius: 10px;
+    overflow: hidden;
+
+}
+
+.result-content {
+    max-height: 300px;
+    overflow-y: auto;
+    /* scrollable area */
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    padding: 5px;
+}
+
+.item:hover {
+    background-color: aliceblue;
+    cursor: pointer;
+}

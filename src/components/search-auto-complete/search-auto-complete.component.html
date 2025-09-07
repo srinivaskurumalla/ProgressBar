@@ -1,0 +1,22 @@
+<h1>Search</h1>
+<div>
+  <input
+    [(ngModel)]="searchQuery"
+    type="text"
+    class="search-box"
+    (input)="search($event)"
+    (focus)="showResults(true)"
+    (blur)="showResults(false)"
+  />
+  @if (loading) {
+  <div>Loading...</div>
+  } @else{ @if (result().length > 0 && showResult) {
+  <div class="result">
+    <div class="result-content">
+      @for (res of result(); track $index) {
+      <div class="item" (mousedown)="selectItem(res)">{{ res?.title }}</div>
+      }
+    </div>
+  </div>
+  } }
+</div>
